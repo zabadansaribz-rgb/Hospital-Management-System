@@ -1,0 +1,6 @@
+{
+  "name": "Arnav Hospital — Billing & Invoice System",
+  "description": "Enterprise clinical billing, itemized OPD and pathology invoicing, insurance claims, and hospital operations workspace for Arnav Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
